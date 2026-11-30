@@ -2,7 +2,7 @@
     "name": "butter/atlas",
     "description": "Unsupported, experimental, pre-1.0 PHP client for API Butter's PDF and Data APIs. No guarantees.",
     "type": "library",
-    "license": "proprietary",
+    "license": "MIT",
     "authors": [
         {
             "name": "Jasper Tey",
