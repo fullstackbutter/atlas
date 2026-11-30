@@ -1,8 +1,8 @@
 # butter/atlas
 
 > [!WARNING]
-> **Unsupported and experimental. Not for public use.**
-> This is an early, private PHP client for API Butter. It is pre-1.0, has no support, and can change or be removed at any time without notice. It is not on Packagist. Don't use it outside Tey Labs projects.
+> **Unsupported, experimental, pre-1.0, no guarantees.**
+> This is an early PHP client for API Butter. It has no support, and any release can change or remove anything without notice. Pin an exact version if you try it.
 
 A small Laravel client for two of [API Butter](https://apibutter.com)'s APIs:
 

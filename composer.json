@@ -1,6 +1,6 @@
 {
     "name": "butter/atlas",
-    "description": "UNSUPPORTED, EXPERIMENTAL PHP client for API Butter's PDF and Data APIs. Not for public use; it may change or disappear without notice.",
+    "description": "Unsupported, experimental, pre-1.0 PHP client for API Butter's PDF and Data APIs. No guarantees.",
     "type": "library",
     "license": "proprietary",
     "authors": [
